@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="kalkulator"/>
+        <attribute name="authors" value="User"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-17 04:46:58 "/>
+        <attribute name="created" value="VXNlcjtERVNLVE9QLTlBNkM5OEw7MjAyNi0xMi0xNzsiMDQ6NDA6NDUgIjsyNjIz"/>
+        <attribute name="edited" value="VXNlcjtERVNLVE9QLTlBNkM5OEw7MjAyNi0xMi0xNzsiMDQ6NDY6NTggIjsxOzI3NDE="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="a, b" type="Integer" array="False" size=""/>
+            <assign variable="a" expression="10"/>
+            <assign variable="b" expression="5"/>
+            <output expression="a &amp; &quot;+&quot; &amp; b &amp; &quot;=&quot; &amp; a+b" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
